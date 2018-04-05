@@ -43,11 +43,25 @@ After a rough landing on the planet **Kepner-453c** all the animals get scattere
 
 ## Competitive Analysis
 
-* **Mario Odyssey:** Open environment 3d Platformer. It also has a system where you use objects from the scene as a way to cross obstacles.
-* **Yooka-Layle:** 
-* **Super Mario 64:** 
-* **Snake-Pass:**
-* **Crash-Bandicoot:**
+* **Mario Odyssey:** Open environment 3d Platformer. It also has a system where you use objects from the scene as a way to cross obstacles 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Link:** [Mario Odyssey](https://www.nintendo.com/games/detail/super-mario-odyssey-switch)
+
+* **Yooka-Laylee:** Open environment 3D Platformer; In this game the different characters are able to transform into "unexpected" shapes, giving them more abilities 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Link:** [Yooka-Laylee](https://www.playtonicgames.com/games/yooka-laylee/)
+
+* **Super Mario 64:** 3D Platformer game where Mario explores the Princess Peach’s Castle and he has to rescue her from Bowser 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Link:** [Super Mario 64](https://en.wikipedia.org/wiki/Super_Mario_64)
+
+* **Snake-Pass:** 3D Puzzle Platformer game where the movement mechanic mirrors the slithering of a snake 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Link:** [Snake-Pass](http://www.snake-pass.com/)
+
+* **Crash-Bandicoot:** 3D Platformer game with limited environments where a genetically altered bandicoot named Crash fights to prevent the evil plans of the scientist Neo Cortex and his lackeys; In this game the main character has to broke some boxes and to overcome certain challenges 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Link:** [Crash-Bandicoot](https://www.crashbandicoot.com/)
 	
 ## Goals
 	
