@@ -35,7 +35,7 @@ After a rough landing on the planet **Kepner-453c** all the animals get scattere
 
 ## Target Platform and HW requirements
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The game is targeted for Windows, but should be easily suited for consoles and other PC operating systems as well.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The game is targeted for **PC/Windows** platform, but should be easily suited for consoles and other PC operating systems as well.
 
 ## License
 
