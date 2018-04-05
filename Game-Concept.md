@@ -7,7 +7,7 @@ After a rough landing on the planet **Kepner-453c** all the animals get scattere
 
 ## Player Motivation
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Tommy** has to take the animals to safety by talking to them and using them in certain obstacles that he, alone, would not be able to cross.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The player will be motivated by the challenging obstacles that he must face to save all the other character (animals). Getting further into the game means the ability to take advantage of the animals he already befriended to cross obstacles that would be impossible without them.
 
 ## Unique Selling Proposition
 
@@ -59,10 +59,13 @@ After a rough landing on the planet **Kepner-453c** all the animals get scattere
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Link:** [Snake-Pass](http://www.snake-pass.com/)
 
-* **Crash-Bandicoot:** 3D Platformer game with limited environments where a genetically altered bandicoot named Crash fights to prevent the evil plans of the scientist Neo Cortex and his lackeys; In this game the main character has to broke some boxes and to overcome certain challenges 
+* **Guitar Hero:** Though the games are very different in concept, Guitar Hero’s game mechanic is somewhat similar to what our mimic mechanic will be. The player has to press some keys (notes) on the right time based on a sound being played 
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Link:** [Crash-Bandicoot](https://www.crashbandicoot.com/)
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Link:** [Guitar Hero](https://www.guitarhero.com/uk/en/game)
 	
 ## Goals
 	
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;We plan on offering a challenging, yet enjoyable, experience for the player by creating a memorable soundtrack and a narrative that the player can feel invested in, while laying a world where the player can explore without ever feeling bored. 
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Our world will have to be carefully designed so that the player can always feel a sense of progression. We plan on doing this by making each animal he befriends unique, and all of them will have a role to play on helping our protagonist achieve his goals.
+
