@@ -15,7 +15,7 @@ After a rough landing on the planet **Kepner-453c** all the animals get scattere
 
 ## Target Market
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The will be targeted at the young generations, from **6 - 18 years old**, of **any gender**. The game will also be targeted at fans of the **3D Platformer**.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The game will be targeted at the young generations, from **6 - 18 years old**, of **any gender**. The game will also be targeted at fans of the **3D Platformer**.
 
 ## Genre
 
