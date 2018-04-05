@@ -1,0 +1,46 @@
+# Game Concept
+
+## Premise
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The planet Earth has been targeted by an alien race that wants to conquer a number of planets from the Milky Way. Astronaut “Tommy Nowe” is then hired by NASA to transport a group of animals to a nearby planet that looks to be a safe harbor for the animal species selected.
+After a rough landing on the planet Kepner-453c all the animals get scattered throughout the planet and Tommy has to go on a journey looking for them all.
+
+## Player Motivation
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Tommy has to take the animals to safety by talking to them and using them in certain obstacles that he, alone, would not be able to cross.
+
+## Unique Selling Proposition
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Our game uses 2 mechanics that distinguishes it from other games of the genre. The first one is the communication aspect, where the player will have to mimic the sound produced by the animals for them to get friendly and allow him to collect them. The second one, is using the collected animals to help the player cross some obstacles. All the animals will have an intuitive purpose to fulfill and selecting the wrong animal in a given situation will result in the player losing a life.
+
+## Target Market
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The will be targeted at the young generations, from **6 - 18 years old**, of **any gender**. The game will also be targeted at fans of the **3D Platformer**.
+
+## Genre
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;3D Action Platformer
+
+## Target Rating
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The game should fall under the **PEGI 7** rating, since some very mild form of violence will be shown when fighting the enemies.
+
+## Target Platform and HW requirements
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The game is targeted for Windows, but should be easily suited for consoles and other PC operating systems as well.
+
+## License
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;N/A	
+
+## Competitive Analysis
+
+* **Mario Odyssey:** Open environment 3d Platformer. It also has a system where you use objects from the scene as a way to cross obstacles.
+* **Yooka-Layle:** 
+* **Super Mario 64:** 
+* **Snake-Pass:**
+* **Crash-Bandicoot:**
+	
+## Goals
+	
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
