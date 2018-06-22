@@ -2,11 +2,11 @@
 
 ## Resource Plan
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The resources used were the 3D models and sounds created by the Design and Sound Design teams. 
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The resources used were the **3D models** and **sounds** created by the **Design** and **Sound Design teams**. 
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A resource plan was created, stipulating dates for the delivery of resources by the external teams.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;We stipulate that 3D models and sounds should be delivered to the MIEIC group by May 17, so that we can test everything correctly and carefully.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;We stipulate that **3D models** and **sounds** should be delivered to the **MIEIC** group by **May 17**, so that we can test everything correctly and carefully.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Most of the resources used were delivered within the expected date and were tested and corrected in a timely manner.
 
@@ -32,11 +32,11 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Next, the milestones created for the development of this game are identified. Some of them were defined by the teachers of the other curricular unit were defined by the group.
 
-* May 3rd - Finalize the priority implementations of the game
-* May 17th - Intermediate Presentation
-* May 24th - Finalize the 3D models integration
-* June 7th - Finalize the audio integration
-* June 18th - Project Assignment
+* **May 3rd -** Finalize the priority implementations of the game
+* **May 17th -** Intermediate Presentation
+* **May 24th -** Finalize the 3D models integration
+* **June 7th -** Finalize the audio integration
+* **June 18th -** Project Assignment
 
 ## What Really Happened
 
