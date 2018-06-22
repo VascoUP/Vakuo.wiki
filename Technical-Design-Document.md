@@ -108,7 +108,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The main character of the game is astronaut **Tommy** hired by **NASA** to transport a group of animals to a nearby planet that looks to be a safe harbor for the animal species selected. After a rough landing on the planet **Kepner-453c** all the animals get scattered throughout the planet. **Tommy** as a person with perseverance, so he assigns himself the mission to look for all animals, even knowing that he may encounter unfriendly creatures and will have to overcome various obstacles.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Tommy** has the power to communicate through mimicry with the animals making friends with them and he still have the ability to attack through 360º jumps that take life of the enemy creatures.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Tommy** has the power to communicate through mimicry with the animals making friendship with them and he still have the ability to attack through 360º jumps that take life of the enemy creatures.
 
 #### Elephant
 
