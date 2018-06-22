@@ -2,7 +2,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The planet **Earth** has been targeted by an alien threat that wants to conquer several planets in the **Milky Way**. The astronaut **Tommy** is then hired by **NASA** to transport a group of animals to a nearby planet with similar characteristics to **Earth**, which appears to be a safe haven for the selected animal species.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;After a violent landing on the planet **Kepner-453c**, all animals have been scattered around the planet, and **Tommy** has to travel through that unknown planet to try to find them and to recall.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;After a violent landing on the planet **Kepner-453c**, all animals have been scattered around the planet, and **Tommy** has to travel through that unknown planet to try to find them and to recall them.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Along the way, **Tommy** encounters several challenges, namely dangers associated with enemy creatures, native to that planet, who do not accept the presence of **Tommy** and try to chase and consequently kill .
 
