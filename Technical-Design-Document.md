@@ -36,7 +36,7 @@
 
 #### External Code
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Most of the assets presented on the game were created by the **Design group** and all existing sounds were provided by the **Sound Design team**. Despite this, the group used certain resources or materials belonging to the **Unity library** to create the river and lake water that appears in the game and to create the game world ground with **Bézier curves**. In addition, we used also the **Post Processing Stack** from **Unity**.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Most of the assets presented on the game were created by the **Design group** and all existing sounds were provided by the **Sound Design team**. Despite this, the group used certain resources or materials belonging to the **Unity library** to create the [river and lake water](https://assetstore.unity.com/packages/vfx/shaders/substances/low-poly-water-gpu-79255) that appears in the game and to create the game world ground with [Bézier curves](https://assetstore.unity.com/packages/tools/bezier-curve-editor-11278). In addition, we used also the [Post Processing Stack](https://assetstore.unity.com/packages/essentials/post-processing-stack-83912) from **Unity**.
 
 ## Game Mechanics
 
