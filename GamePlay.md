@@ -8,7 +8,7 @@
 
 ### Player walks around the world
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Astronaut **Tommy** has to walk the world in order to reach different points of the planet. This moves the player using the **W-A-S-D keys**, as well as the computer’s **arrow keys**.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Astronaut **Tommy** has to walk around the world in order to reach different points of the planet. This moves the player using the **W-A-S-D keys**, as well as the computer’s **arrow keys**.
 
 * W or ↑ - To move the player forward
 * S or ↓ - To move the player to the back
@@ -32,7 +32,7 @@
 * 3 - To mimic sound represented by a prism-like solid
 * 4 - To mimic sound represented by a sphere-like solid
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Passing successfully all the phases of mimicry, the player saves the animal with whom he made friends, in his inventory, being able to consult it later in the proper places, where he will need the help of his animals.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Passing successfully all the phases of mimicry, the player saves the animal with whom he made friendship, in his inventory, being able to consult it later in the proper places, where he will need the help of his animals.
 
 ### Player overcomes obstacles with his animals
 
@@ -46,15 +46,15 @@
 
 ### Player overpasses platforms
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;There are some platforms that allow he to reach places in the game that without them would be unreachable.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;There are some platforms that allow him to reach places in the game that without them would be unreachable.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Some **platforms** are activated through interactions with objects, namely the **first platform** that allows to reach the **elephant**. In order to activate this platform, it is necessary to enter the **cave in the crater** and interact with the present object through the **E key**. After the interaction, the respective platform is activated and the player can use it.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Then after making friends with the elephant, he can walk to a mountain using a new platform that will take the player to the turtle. In this case, this platform doesn’t need any kind of interaction with objects to be activated.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Then after making friendship with the elephant, he can walk to a mountain using a new platform that will take the player to the turtle. In this case, this platform doesn’t need any kind of interaction with objects to be activated.
 
 ### Power Ups
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;There is just a kind of power up in the game, this being an addition of a life to the player's current lives.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;There is just one kind of power up in the game that adds life to the player's current lives.
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;A player who always battles with an enemy or suffers some kind of fall, loses lives, which can recover whenever he attacks and kills an evil creature (enemy).
 
