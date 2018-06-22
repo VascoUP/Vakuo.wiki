@@ -6,7 +6,7 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The route around the planet contains obstacles with different associated difficulties, such as the existence of enemy creatures trying to attack the astronaut or barriers like rivers that can only be crossed through the help of the animals that **Tommy** carried with him on the ship. In order for **Tommy** to win the trust and friendship of his animals, he will have to overcome mime challenges by emitting the sounds that the animal is presenting. In addition, along the world he will find several platforms that he can overcome, some of which can help him on his way.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;After finding and being friends with all the fugitive animals, **Tommy manages** to escape to a safe place, away from the enemy creatures, winning the game.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;After finding and being friends with all the fugitive animals, **Tommy** manages to escape to a safe place, away from the enemy creatures, winning the game.
 
 ## Premise
 
