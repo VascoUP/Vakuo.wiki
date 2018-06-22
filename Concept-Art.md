@@ -3,44 +3,44 @@
 ## Influences
 
 The concept art for this game was inspired by to other games like [Polyphony](http://games.ucla.edu/game/poliphony/) and [Patapon](https://www.playstation.com/en-us/games/patapon-psp/).
-All the characters and elements of environment have a funny and affectionate look, with some similarities to a cartoon. This 3D models also followed a low poly style with pastel colors.
+All the characters and elements of environment have a funny and affectionate look, with some similarities to a cartoon. This **3D models** also followed a low poly style with pastel colors.
 
 ## Characters
 
 ### Astronaut
 
-Astronaut Tommy is presented as a character with a funny and loving look. This one has an astronaut suit and his backpack, always with his helmet on his head. Its colors are simple, having only 5 colors that characterize it: white, red, yellow, gray and black. Most of its apparel is white, except arms that are red and boots that are yellow. The remaining colors are applied in some details in Tommy's suit.
+Astronaut **Tommy** is presented as a character with a funny and loving look. This one has an astronaut suit and his backpack, always with his helmet on his head. Its colors are simple, having only **5 colors** that characterize it: **white, red, yellow, gray** and **black**. Most of its apparel is white, except arms that are red and boots that are yellow. The remaining colors are applied in some details in **Tommy**'s suit.
 
 #### 3D Modeling
 
-Tommy, for having a robust astronaut suit, is the most modular (less organic) character of all. It was constructed from geometric solids: the head, being the helmet, was created from a sphere and the arms through thick cylinders.
+**Tommy**, for having a robust astronaut suit, is the most modular (less organic) character of all. It was constructed from geometric solids: the head, being the helmet, was created from a sphere and the arms through thick cylinders.
 
 The trunk, legs, feet and backpack, although they have been modeled face to face (through extrudes), try to follow the same rule of rounded solids, with no sharp edges. Also the hands have cylindrical fingers, thick and rounded at the tips.
 
 ### Turtle
 
-The turtle like all the other characters has a caring appearance. This was inspired by the visualization of images of turtles, being the coloration in green tones, making it the most realistic possible, but adopting also the appearance of a cartoon.
+The **turtle** like all the other characters has a caring appearance. This was inspired by the visualization of images of **turtles**, being the coloration in **green tones**, making it the most realistic possible, but adopting also the appearance of a cartoon.
 
 #### 3D Modeling
 
-For the development of the turtle, we start with the carapace from a cube using the cuts loop and adjust it to look like the desired aspect. The head was molded face to face from the design but the legs were created directly from cylinders. From the beginning of our modeling, we used the mirror modifier.
+For the development of the **turtle**, we start with the carapace from a cube using the cuts loop and adjust it to look like the desired aspect. The head was molded face to face from the design but the legs were created directly from cylinders. From the beginning of our modeling, we used the mirror modifier.
 
 
 ### Elephant
 
-The elephant's character, just like Tommy and the turtle, has a cute, funny look, with a similarity with cartoons. This was inspired by the visualization of images of elephants, so it is composed of a single color, a shade of purplish blue, that runs all over its body. 
+The **elephant**'s character, just like **Tommy** and the **turtle**, has a cute, funny look, with a similarity with cartoons. This was inspired by the visualization of images of elephants, so it is composed of a single color, a shade of **purplish blue**, that runs all over its body. 
 
 #### 3D Modeling
 
-The elephant was modeled with the same process used for the turtle, using as a reference a photograph of an actual baby elephant, since the design we created initially did not look as intended in 3D. As in the turtle, from the beginning of the development of the elephant had the mirror modifier present.
+The **elephant** was modeled with the same process used for the **turtle**, using as a reference a photograph of an actual baby elephant, since the design we created initially did not look as intended in **3D**. As in the **turtle**, from the beginning of the development of the elephant had the mirror modifier present.
 
 ### Enemy
 
-The character of the enemy was the key piece for the idealization of all the characters. This character belonged to the portfolio of the Design team and it was through her that it was defined that all the other characters and the game environment would have an affectionate and cartoon-like appearance. The enemy thus has a funny and beloved aspect that deceives, since they are evil characters. In its characterization it contains only a solid color for its color, in a purplish tone and a brownish / grayish tone for its horns. 
+The character of the **enemy** was the key piece for the idealization of all the characters. This character belonged to the portfolio of the Design team and it was through her that it was defined that all the other characters and the game environment would have an affectionate and cartoon-like appearance. The **enemy** thus has a funny and beloved aspect that deceives, since they are evil characters. In its characterization it contains only a solid color for its color, in a **purplish** tone and a **brownish / grayish tone** for its horns. 
 
 #### 3D Modeling
 
-Through a cylinder, we form the body developing it through loop cuts, as well as its remaining elements (arms, legs and horns). The eyes were formed from planes, later integrated with the modifier solidify. In addition to this modifier, we also use the mirror modifier in building the enemy.
+Through a cylinder, we form the body developing it through loop cuts, as well as its remaining elements (arms, legs and horns). The eyes were formed from planes, later integrated with the modifier solidify. In addition to this modifier, we also use the mirror modifier in building the **enemy**.
 
 ### Game World
 
