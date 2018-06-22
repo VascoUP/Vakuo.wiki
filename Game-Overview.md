@@ -4,9 +4,9 @@
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Vakuo** is a **single player game**, where the player, named **Tommy**, who is an astronaut of **NASA**, has to find all animals who was carrying on his ship and fled in fear after a sudden landing on the planet **Kepner-453c**.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The route around the planet contains obstacles with different associated difficulties, such as the existence of enemy creatures trying to attack the astronaut or barriers like rivers that can only be crossed through the help of the animals that **Tommy** carried with him on the ship. In order for **Tommy** to win the trust and friendship of his animals, he will have to overcome mime challenges by emitting the sounds that the animal is presenting. In addition, this along the course he will find several platforms that he can overcome, some of which help him on his way.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;The route around the planet contains obstacles with different associated difficulties, such as the existence of enemy creatures trying to attack the astronaut or barriers like rivers that can only be crossed through the help of the animals that **Tommy** carried with him on the ship. In order for **Tommy** to win the trust and friendship of his animals, he will have to overcome mime challenges by emitting the sounds that the animal is presenting. In addition, along the world he will find several platforms that he can overcome, some of which can help him on his way.
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;After finding and making friends with all the fugitive animals, **Tommy** manages to escape to a safe place, away from the enemy creatures, winning the game.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;After finding and being friends with all the fugitive animals, **Tommy manages** to escape to a safe place, away from the enemy creatures, winning the game.
 
 ## Premise
 
