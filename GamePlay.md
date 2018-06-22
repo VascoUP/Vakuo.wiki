@@ -76,4 +76,4 @@ Below is a summary of all the game commands that can be used
 * 4 - To mimic sound represented by a sphere-like solid
 * I - To access the inventory at the indicated places
 * ESC - To access the pause menu
-* SPACE BAR - To make the play jump
+* SPACE BAR - To make the player jump
